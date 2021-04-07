@@ -1,6 +1,6 @@
 Welcome to the COMS3009A-Agile-Sprinters wiki!
 
-Our Social Media/Market Place Clone Project allows users to exchange messages and chat on the application. The program will be written in Java and PHP. 
+Our Social Media/Market Place Clone Project allows users to exchange messages and chat on the application. The program will be written using Android Studio (Java), SQL and PHP. 
 
 **Features include:**
 
