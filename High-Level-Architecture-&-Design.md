@@ -11,16 +11,16 @@ Requirements to run this project include:
 * PHP (version 5.5.9-1ubuntu4.29)
 
 # Dependencies
-    implementation 'androidx.appcompat:appcompat:1.1.0'
-    implementation 'com.google.android.material:material:1.1.0'
-    implementation 'androidx.constraintlayout:constraintlayout:1.1.3'
-    implementation 'androidx.annotation:annotation:1.1.0'
-    testImplementation 'junit:junit:4.+'
-    androidTestImplementation 'androidx.test.ext:junit:1.1.1'
-    androidTestImplementation 'androidx.test.espresso:espresso-core:3.2.0'
-    implementation 'androidx.navigation:navigation-fragment:2.2.2'
-    implementation 'androidx.navigation:navigation-ui:2.2.2'
-    implementation'com.squareup.okhttp3:okhttp:4.3.1'
+     'androidx.appcompat:appcompat:1.1.0'
+     'com.google.android.material:material:1.1.0'
+     'androidx.constraintlayout:constraintlayout:1.1.3'
+     'androidx.annotation:annotation:1.1.0'
+     'junit:junit:4.+'
+     'androidx.test.ext:junit:1.1.1'
+     'androidx.test.espresso:espresso-core:3.2.0'
+     'androidx.navigation:navigation-fragment:2.2.2'
+     'androidx.navigation:navigation-ui:2.2.2'
+    'com.squareup.okhttp3:okhttp:4.3.1'
 
 # Testing
 How are we going to be testing this project?
