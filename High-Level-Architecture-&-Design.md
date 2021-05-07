@@ -7,8 +7,7 @@ Add description!
 # Requirements
 Requirements to run this project include:
 * Android Studio (version 4.1.3) - using Java
-* MySQL (version 8.0.23)
-* PHP (version 5.5.9-1ubuntu4.29)
+* Firebase Database - uses NoSQL
 
 # Dependencies
      'androidx.appcompat:appcompat:1.1.0'
