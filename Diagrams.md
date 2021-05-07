@@ -1,4 +1,6 @@
-# Use Case Diagram
+# Sprint 1
+
+## Use Case Diagram
 
 The use case diagram depicts actor 1 as User who can sign into the system or sign up for the system if he does not yet have an account. There is also a second actor, which is the system. This creates the chat widows for the user to chat on.
 
