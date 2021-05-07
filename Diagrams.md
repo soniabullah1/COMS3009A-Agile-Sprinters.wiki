@@ -18,5 +18,7 @@ The use case diagram depicts actor 1 as User who can sign into the system or sig
 
 ## Process View (Activity Diagram):
 
+![Process View - Activity Diagram-3](https://user-images.githubusercontent.com/81515681/117500048-60d04700-af7c-11eb-929b-658638883fc9.png)
+
 ## Physical View (Deployment Diagram):
 
