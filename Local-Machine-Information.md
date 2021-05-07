@@ -1,4 +1,3 @@
-Add information regarding what database we are using, what emulator we are running the app on, etc...
 # Database:
 The application makes use of the Firebase Authentication library. Firebase is Google's mobile application development platform and is a NoSQL database. 
 
