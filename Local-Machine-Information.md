@@ -12,20 +12,14 @@ Version 29.0.3
 Version 29
 
 ## Emulator:
-### Name: 
-Pixel 2 API R
+### Name: Pixel 2 API R
 
-### Resolution:
-1080 x 1920: 420dpi
+### Resolution: 1080 x 1920: 420dpi
 
-### API:
-R
+### API: R
 
-### Target:
-Android 11.0
+### Target: Android 11.0
 
-### CPU/ABI:
-x86
+### CPU/ABI: x86
 
-### Size on Disk:
-11GB
+### Size on Disk: 11GB
