@@ -1,8 +1,22 @@
 # Sprint 1
 
-## Use Case Diagram
+## Use Case Diagram:
 
 The use case diagram depicts actor 1 as User who can sign into the system or sign up for the system if he does not yet have an account. There is also a second actor, which is the system. This creates the chat widows for the user to chat on.
 
 <img width="860" alt="Use Case Diagram" src="https://user-images.githubusercontent.com/81515681/117499185-2619df00-af7b-11eb-9d0c-b9747a76871f.png">
+
+# Sprint 2
+
+## Use Case Diagram:
+
+![Use Case Diagram 2](https://user-images.githubusercontent.com/81515681/117499536-a50f1780-af7b-11eb-8286-c103cd05a3f2.jpg)
+
+## Logical View:
+
+## Development View (Component Diagram):
+
+## Process View (Activity Diagram):
+
+## Physical View (Deployment Diagram):
 
