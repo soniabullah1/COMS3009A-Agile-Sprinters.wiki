@@ -12,7 +12,9 @@ The use case diagram depicts actor 1 as User who can sign into the system or sig
 
 ![Use Case Diagram 2](https://user-images.githubusercontent.com/81515681/117499536-a50f1780-af7b-11eb-8286-c103cd05a3f2.jpg)
 
-## Logical View:
+## Logical View (State Diagram):
+
+![Logical View (State Diagram)](https://user-images.githubusercontent.com/81515681/117584056-e550d000-b10a-11eb-8973-d15d0bd3813c.JPG)
 
 ## Development View (Component Diagram):
 
