@@ -26,3 +26,5 @@ The use case diagram depicts actor 1 as User who can sign into the system or sig
 
 ## Physical View (Deployment Diagram):
 
+![Deployment Diagram](https://user-images.githubusercontent.com/81515681/117584726-cbb18780-b10e-11eb-8a3d-917d0397b8c3.png)
+
