@@ -5,7 +5,7 @@
 ![Use Case Diagram](https://user-images.githubusercontent.com/81515681/119196417-6b173880-ba86-11eb-9d50-fbe28eb75226.JPG)
 
 
-## Logical View:
+## Logical View
 
 ### State Diagram:
 
@@ -14,14 +14,14 @@
 ### Class Diagram:
 
 
-## Development View:
+## Development View
 
 ### Component Diagram:
 
 ![Component Diagram](https://user-images.githubusercontent.com/81515681/119196497-90a44200-ba86-11eb-8a07-88c090d59265.png)
 
 
-## Process View:
+## Process View
 
 ### Activity Diagram:
 
@@ -32,7 +32,7 @@
 ![Sequence Diagram](https://user-images.githubusercontent.com/81515681/119196607-bb8e9600-ba86-11eb-9168-3437ec478637.jpg)
 
 
-## Physical View:
+## Physical View
 
 ### Deployment Diagram:
 
