@@ -13,6 +13,7 @@
 
 ### Class Diagram:
 
+![Class Diagram](https://user-images.githubusercontent.com/81515681/119271237-f9172e80-bc00-11eb-879c-f36fcdba9c82.JPG)
 
 ## Development View
 
