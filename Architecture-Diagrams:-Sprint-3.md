@@ -30,7 +30,7 @@
 
 ### Sequence Diagram:
 
-![Sequence Diagram](https://user-images.githubusercontent.com/81515681/119196607-bb8e9600-ba86-11eb-9168-3437ec478637.jpg)
+![Sequence Diagram](https://user-images.githubusercontent.com/81515681/119336213-a899e280-bc8d-11eb-8a66-f705bb992255.png)
 
 
 ## Physical View
