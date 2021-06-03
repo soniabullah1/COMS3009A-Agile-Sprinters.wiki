@@ -22,4 +22,5 @@ Requirements to run this project include:
     'com.squareup.okhttp3:okhttp:4.3.1'
 
 # Testing
-How are we going to be testing this project?
+Junit is been used to test Java code that has no dependancy on Android Studio.
+We are using the Espresso testing framework, provided by AndroidX Test, provides APIs for writing UI tests to simulate user interactions within a single target app.
