@@ -41,4 +41,4 @@
 
 # Sprint 4
 
-All Sprint 4 diagrams are included [here](https://github.com/soniabullah1/COMS3009A-Agile-Sprinters/tree/main/Final%20Architecture%20Diagrams).
+All Sprint 4 diagrams are included [here](https://github.com/soniabullah1/COMS3009A-Agile-Sprinters/blob/main/Final%20Architecture%20Diagrams/Final%20Architecture%20Diagrams%20Sprint%201-4.pdf).
