@@ -8,7 +8,7 @@ Our Social Media/Market Place Clone Project allows users to exchange messages an
 * Option to reset password via email if the password has been forgotten
 * Text message exchange between users
 * Image exchange between users with or without captions
-* Unique chat lists
+* Unique chat lists displayed with last message exchanged between two users
 * View a complete chat history of all messages exchanged with timestamps on each message
 * Read receipts on last message sent
 * Edit profile picture, username, contact number and password
