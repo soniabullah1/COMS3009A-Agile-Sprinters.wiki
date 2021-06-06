@@ -38,3 +38,7 @@
 ### Deployment Diagram:
 
 ![Deployment Diagram](https://user-images.githubusercontent.com/81515681/119196567-ab76b680-ba86-11eb-9723-e0e1ef9f64f6.JPG)
+
+# Sprint 4
+
+All Sprint 4 diagrams are included [here].(https://github.com/soniabullah1/COMS3009A-Agile-Sprinters/tree/main/Final%20Architecture%20Diagrams)
