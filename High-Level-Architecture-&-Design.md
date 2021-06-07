@@ -25,16 +25,52 @@ Requirements to run this project include:
 * Firebase Database - uses NoSQL
 
 # Dependencies
-     'androidx.appcompat:appcompat:1.1.0'
-     'com.google.android.material:material:1.1.0'
-     'androidx.constraintlayout:constraintlayout:1.1.3'
-     'androidx.annotation:annotation:1.1.0'
-     'junit:junit:4.+'
-     'androidx.test.ext:junit:1.1.1'
-     'androidx.test.espresso:espresso-core:3.2.0'
-     'androidx.navigation:navigation-fragment:2.2.2'
-     'androidx.navigation:navigation-ui:2.2.2'
-    'com.squareup.okhttp3:okhttp:4.3.1'
+
+## Implementation:
+'com.github.bxute:StoryView:v1.0'  
+'com.android.support:appcompat-v7:29.0.0'
+'com.android.support.constraint:constraint-layout:2.0.4'
+'androidx.constraintlayout:constraintlayout:2.0.4'
+'androidx.legacy:legacy-support-v4:1.0.0'
+'com.google.firebase:firebase-storage:19.2.2'
+'com.google.android.material:material:1.4.0-alpha02'
+'com.google.android.material:material:1.1.0-beta01'
+'com.android.support:multidex:1.0.3'
+'androidx.recyclerview:recyclerview:1.2.0'
+'androidx.appcompat:appcompat:1.2.0'
+'com.google.android.material:material:1.3.0'
+'androidx.constraintlayout:constraintlayout:2.0.4'
+'com.android.support:support-v4:29.0.0'
+'com.android.support:design:29.0.0'
+'com.android.support:cardview-v7:29.0.0'
+'de.hdodenhof:circleimageview:3.1.0'
+'com.github.bumptech.glide:glide:4.12.0'
+'gr.pantrif:easy-android-splash-screen:0.0.1'
+
+## Firebase Implementation:
+
+'com.google.firebase:firebase-auth:20.0.4'
+'com.google.firebase:firebase-database:19.7.0'
+'com.google.firebase:firebase-analytics'
+implementation platform('com.google.firebase:firebase-bom:27.0.0')
+
+## Test Implementation:
+
+'junit:junit:4.13.2'
+'com.android.support.test:runner:1.0.2'
+'com.android.support.test.espresso:espresso-core:3.0.2'
+'org.junit.jupiter:junit-jupiter-api:5.2.0'
+'com.android.support.test:rules:1.0.2'
+'androidx.test.espresso:espresso-core:3.3.0'
+'androidx.test:runner:1.3.0'
+'androidx.test:rules:1.3.0'
+'com.21buttons:fragment-test-rule:2.0.1'
+'junit:junit:4.13.2'
+'androidx.test.ext:junit:1.1.2'
+'androidx.test.espresso:espresso-core:3.3.0'
+
+## Debug Implementation:
+'com.21buttons:fragment-test-rule-extras:2.0.1'
 
 # Testing
 Junit is been used to test Java code that has no dependancy on Android Studio.
