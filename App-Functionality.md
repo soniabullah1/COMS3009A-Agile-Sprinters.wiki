@@ -40,3 +40,25 @@ The client will open the application, which will initiate the welcome screen. If
 
 # Non-Functional Requirements
 
+## Reliability 
+our app is reliable since every time a user performs a important action it is verified. For example, when a user registers there is a confirmation message that pops up that says registration was successfully. Internet access is required for chatting as well as granting permission for the App to access your galley is required should you wish to send images, upload a profile picture, and upload statuses.
+
+## Performance 
+Our app has a very good response time, however, with sending images and uploading big files it does take a bit longer. All cell phones come with different screen sizes, so our App can accommodate for that and ensure that they have a great experience while using our app.
+
+## Supportability
+At this point in time our App does not have a feature to ask for help etc. however, in the future we would like to implement this to give our clients the best user experience possible.
+
+## Implementation 
+Our App has an easy flow of events, and it is simple to navigate our App. 
+
+## Interface 
+The color scheme is easy on the eyes and looks very slick and modern. Further, the app has fragments, nice buttons as well as several other features that makes the app work well.
+
+## Legal 
+There are no legal aspects to our App at this point since we do not require access to the whole device rather only the galley. Further, we do ask the user permission before accessing the Gallery and therefore, no user needs to be concerned about their privacy.
+
+## Security 
+Since our App hashes the passwords as well as is stored in a secure database the user should feel no need of uncertainty that their accounts will be hacked.
+
+
