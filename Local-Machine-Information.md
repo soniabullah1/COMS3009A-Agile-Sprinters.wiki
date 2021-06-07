@@ -11,14 +11,14 @@ Version 29.0.3
 Version 29
 
 ## Emulator:
-### Name: Pixel 2 API R
+### Name: Pixel 3a API 30
 
-### Resolution: 1080 x 1920: 420dpi
+### Resolution: 1080 x 2220: 440dpi
 
-### API: R
+### API: 30
 
-### Target: Android 11.0
+### Target: Android 11.0 (Google Play)
 
 ### CPU/ABI: x86
 
-### Size on Disk: 11GB
+### Size on Disk: 9.9GB
