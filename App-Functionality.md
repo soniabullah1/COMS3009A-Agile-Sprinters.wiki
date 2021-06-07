@@ -15,17 +15,17 @@ The client will be on the homepage once logged in. They will be able to select a
 
 ## Updating Profile Information
 
-### Update Profile Picture:
+### 1. Update Profile Picture:
 The client will be on the homepage once logged in. They will be able to navigate to their personal profile page where they will be able to edit their profile picture. They can select the new picture and will then be able to view the updated profile picture once it has been saved. 
 
-### Update Username:
+### 2. Update Username:
 The client will be on the homepage once logged in. They will be able to navigate to their personal profile page where they will be able to edit their username. They can change their username and will then be able to view the updated username once it has been saved. 
 
 
-### Update Contact Number:
+### 3. Update Contact Number:
 The client will be on the homepage once logged in. They will be able to navigate to their personal profile page where they will be able to edit their contact number. They can change their contact number and will then be able to view the updated contact number once it has been saved. 
 
-### Change Password:
+### 4. Change Password:
 The client will be on the homepage once logged in. They will be able to navigate to their personal profile page where they will be able to change their current password. Once they click on the option to change their password, they will be navigated to a password reset screen where they can change their password. After the change has been made, they can login with their new password. 
 
 ## User Statuses/Stories
