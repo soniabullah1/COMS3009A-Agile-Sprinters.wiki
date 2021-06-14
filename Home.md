@@ -19,13 +19,8 @@ Our Social Media/Market Place Clone Project allows users to exchange messages an
 * Enlarging profile pictures and other images exchanged for an easier viewing experience
 
 Table of Contents:
-1. [Functional Requirements](#functional-requirements)
-2. [Non-Functional Requirements](#non-functional-requirements)
-3. [Project Overview](#project-overview)
-4. [Design Overview](#design-overview)
-5. [Requirements](#requirements)
-6. [Dependencies](#dependencies)
-7. [Testing](#testing)
+1. [App Functionality](https://github.com/soniabullah1/COMS3009A-Agile-Sprinters/wiki/App-Functionality#non-functional-requirements)
+3. 
 8. [Installation Guide](#installation-guide)
 9. [Local Machine Information](#local-machine-information)
 10. [More About Us](#more-about-us)
