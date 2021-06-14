@@ -46,6 +46,7 @@ Requirements to run this project include:
 * 'de.hdodenhof:circleimageview:3.1.0'
 * 'com.github.bumptech.glide:glide:4.12.0'
 * 'gr.pantrif:easy-android-splash-screen:0.0.1'
+* 'com.github.3llomi:CircularStatusView:V1.0.2'
 
 **Firebase Implementation:**
 * 'com.google.firebase:firebase-auth:20.0.4'
