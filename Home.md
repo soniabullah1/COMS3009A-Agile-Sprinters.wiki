@@ -17,3 +17,15 @@ Our Social Media/Market Place Clone Project allows users to exchange messages an
 * Option to add and delete an image status with or without captions
 * View statuses from other users
 * Enlarging profile pictures and other images exchanged for an easier viewing experience
+
+Table of Contents:
+1. [Functional Requirements](#functional-requirements)
+2. [Non-Functional Requirements](#non-functional-requirements)
+3. [Project Overview](#project-overview)
+4. [Design Overview](#design-overview)
+5. [Requirements](#requirements)
+6. [Dependencies](#dependencies)
+7. [Testing](#testing)
+8. [Installation Guide](#installation-guide)
+9. [Local Machine Information](#local-machine-information)
+10. [More About Us](#more-about-us)
