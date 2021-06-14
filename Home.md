@@ -20,7 +20,7 @@ Our Social Media/Market Place Clone Project allows users to exchange messages an
 
 Table of Contents:
 1. [App Functionality](https://github.com/soniabullah1/COMS3009A-Agile-Sprinters/wiki/App-Functionality#non-functional-requirements)
-3. 
-8. [Installation Guide](#installation-guide)
-9. [Local Machine Information](#local-machine-information)
-10. [More About Us](#more-about-us)
+2. [High Level Architecture & Design](https://github.com/soniabullah1/COMS3009A-Agile-Sprinters/wiki/High-Level-Architecture-&-Design#testing) 
+3. [Installation Guide](https://github.com/soniabullah1/COMS3009A-Agile-Sprinters/wiki/Installation-Guide)
+4. [Local Machine Information](https://github.com/soniabullah1/COMS3009A-Agile-Sprinters/wiki/Local-Machine-Information)
+5. [More About Us](https://github.com/soniabullah1/COMS3009A-Agile-Sprinters/wiki/More-About-Us)
