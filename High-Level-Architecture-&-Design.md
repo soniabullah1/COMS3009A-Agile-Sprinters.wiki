@@ -1,8 +1,9 @@
-# [Project Overview](#project-overview)
-1. [Design Overview](#design-overview)
-2. [Requirements](#requirements)
-3. [Dependencies](#dependencies)
-4. [Testing](#testing)
+# Table of Contents:
+1. [Project Overview](#project-overview)
+2. [Design Overview](#design-overview)
+3. [Requirements](#requirements)
+4. [Dependencies](#dependencies)
+5. [Testing](#testing)
 
 # Project Overview
 This application is a social media platform on which users may communicate with other users in the form of text messages and either single or multiple image messages with or without captions. Users may also upload and delete their own stories as well as view stories from other users for a duration of 5 seconds. Users that are new to the application will be required to create a new account. Once registered, a user will be able to sign-in and communicate with other users on the application. The application will allow users to view a list of chats that they are a part of and once a chat has been selected, the user will be able to view a history previous messages exchanged. They user may also update their profile information whenever they would like to.
